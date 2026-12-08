@@ -1,0 +1,162 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: #eeeeee;
+    color: #222222;
+    font-family: Arial, sans-serif;
+}
+
+.app {
+    width: 100%;
+    max-width: 500px;
+    padding: 25px;
+    background: white;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.logo {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+h1 {
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #666666;
+    font-size: 14px;
+}
+
+/* Kijelző */
+.screen {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #eeeeee;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #dddddd;
+}
+
+.row:last-of-type {
+    border-bottom: none;
+}
+
+.row small {
+    color: #555555;
+}
+
+.row b {
+    text-align: right;
+}
+
+.msg {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #555555;
+}
+
+/* Választók */
+fieldset {
+    border: none;
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+legend {
+    margin-bottom: 10px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    gap: 10px;
+}
+
+.options input {
+    position: absolute;
+    opacity: 0;
+}
+
+.options label {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 12px;
+    background: #f5f5f5;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.options input:checked + label {
+    background: #e3e3e3;
+    border: 2px solid #555555;
+}
+
+.options input:focus-visible + label {
+    outline: 2px solid #333333;
+}
+
+.code {
+    font-size: 12px;
+    color: #555555;
+}
+
+.options strong {
+    font-size: 15px;
+}
+
+.options em {
+    font-style: normal;
+    font-size: 13px;
+    color: #666666;
+}
+
+/* Fizetés gomb */
+.pay {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #555555;
+    border-radius: 5px;
+    background: #444444;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.pay:hover {
+    background: #333333;
+}
+
+footer {
+    margin-top: 15px;
+    text-align: center;
+    color: #777777;
+    font-size: 12px;
+}

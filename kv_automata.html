@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Okos kávéautomata</title>
+    <link rel="stylesheet" href="kv_automata.css">
+</head>
+<body>
+
+<main class="app">
+
+    <header>
+        <div class="logo">☕</div>
+        <h1>Okos kávéautomata</h1>
+        <p>Válassz italt és méretet, majd fizess.</p>
+    </header>
+
+    <section class="screen" aria-live="polite">
+        <div class="row">
+            <small>Ital</small>
+            <b id="kivalasztott-ital">—</b>
+        </div>
+
+        <div class="row">
+            <small>Méret</small>
+            <b id="kivalasztott-meret">—</b>
+        </div>
+
+        <div class="row">
+            <small>Fizetendő</small>
+            <b id="ar">0 Ft</b>
+        </div>
+
+        <div class="row">
+            <small>Egyenleg</small>
+            <b id="egyenleg">1000 Ft</b>
+        </div>
+
+        <p class="msg" id="uzenet">Válassz italt és méretet!</p>
+    </section>
+
+    <fieldset>
+        <legend>1. Ital</legend>
+
+        <div class="options">
+            <input type="radio" name="italKod" id="ital-k1" value="K1">
+            <label for="ital-k1">
+                <span class="code">K1</span>
+                <strong>Espresso</strong>
+                <em>450 Ft</em>
+            </label>
+
+            <input type="radio" name="italKod" id="ital-k2" value="K2">
+            <label for="ital-k2">
+                <span class="code">K2</span>
+                <strong>Cappuccino</strong>
+                <em>650 Ft</em>
+            </label>
+
+            <input type="radio" name="italKod" id="ital-t1" value="T1">
+            <label for="ital-t1">
+                <span class="code">T1</span>
+                <strong>Zöld tea</strong>
+                <em>400 Ft</em>
+            </label>
+        </div>
+    </fieldset>
+
+    <fieldset>
+        <legend>2. Méret</legend>
+
+        <div class="options">
+            <input type="radio" name="meret" id="meret-s" value="S">
+            <label for="meret-s">
+                <span class="code">S</span>
+                <strong>Kicsi</strong>
+                <em>+0 Ft</em>
+            </label>
+
+            <input type="radio" name="meret" id="meret-m" value="M">
+            <label for="meret-m">
+                <span class="code">M</span>
+                <strong>Közepes</strong>
+                <em>+150 Ft</em>
+            </label>
+
+            <input type="radio" name="meret" id="meret-l" value="L">
+            <label for="meret-l">
+                <span class="code">L</span>
+                <strong>Nagy</strong>
+                <em>+300 Ft</em>
+            </label>
+        </div>
+    </fieldset>
+
+    <button type="button" class="pay" id="fizetes">
+        Fizetés
+    </button>
+
+    <footer>Kávéautomata</footer>
+
+</main>
+<script src="kv_automata.js" defer></script>
+</body>
+</html>
